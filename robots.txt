@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://komtek20.github.io/sitemap.xml

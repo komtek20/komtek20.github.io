@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+    <rect width="900" height="650" fill="#e3efe7"/>
+    <circle cx="720" cy="120" r="70" fill="#fff7cf"/>
+    <path d="M0 470 C180 380 300 430 450 360 C610 285 760 360 900 300 L900 650 L0 650 Z" fill="#8fb8a2"/>
+    <path d="M0 520 C180 430 320 500 490 410 C640 330 780 430 900 370 L900 650 L0 650 Z" fill="#5d8e78"/>
+    <rect x="85" y="300" width="130" height="120" rx="12" fill="#ffffff" opacity=".95"/>
+    <rect x="120" y="250" width="60" height="55" rx="6" fill="#365f7d"/>
+    <rect x="615" y="335" width="160" height="90" rx="8" fill="#fff" opacity=".9"/>
+    <path d="M600 335 L695 260 L790 335 Z" fill="#b8734d"/>
+    <text x="450" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" fill="#16324a">Swiss Alps</text>
+    <text x="450" y="145" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="4" fill="#365f7d">KOMTEK20 TRAVEL</text>
+    </svg>
